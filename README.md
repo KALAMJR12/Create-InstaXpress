@@ -24,18 +24,13 @@ InstaXpress is an e-commerce website designed for buying and selling items.
    cd Create-InstaXpress
    ```
 
-2. Open `index.html` directly in your browser, or start a local server:
-   ```bash
-   python -m http.server 8000
-   ```
-
-3. Visit `http://localhost:8000`.
+2. Open `index.html` directly in your browser
 
 ## Technologies
 
 - HTML
 - CSS
-- JavaScript
+
 
 ## Contributing
 
